@@ -19,12 +19,12 @@
     <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="linkedin" height="22px" width="22px" />
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:eissa.dev@example.com">
+  <a href="mailto:essa.dev@example.com">
     <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/protonmail.svg" alt="email" height="22px" width="22px" />
   </a>
 </p>
 
-I'm a second-year student at the Faculty of Computers and Artificial Intelligence – MNU 👨‍🎓. I'm passionate about software development, data analysis, and building real-world projects with code that matters 🚀.
+I'm a third-year Computer Science student at the Faculty of Computers and Artificial Intelligence – MNU 👨‍🎓. I’m passionate about building real-world software solutions, diving deep into data analysis, and solving problems with clean code 🚀.
 
 I work with:
 - C++ 💪
@@ -33,8 +33,8 @@ I work with:
 - Python 🐍
 
 Some of my real projects:
-- 🧠 **DreamCrafter** – Python-based creative AI project
-- 🏢 **Real Estate Management System** – Full-stack desktop app
+- 🧠 **DreamCrafter** – A Python-based creative AI project
+- 🏢 **Real Estate Management System** – A desktop app for managing real estate data
 
 ---
 
@@ -43,14 +43,14 @@ Some of my real projects:
 - Data Structures & Algorithms
 - Object-Oriented Programming (OOP)
 - SQL / MySQL
-- Data Analysis with Pandas, NumPy, Seaborn, scikit-learn
-- Power BI 📊
-- Problem-solving & teamwork
+- Python Libraries: Pandas, NumPy, Matplotlib, Seaborn, scikit-learn
+- Data Visualization & Dashboards with Power BI
+- Teamwork & Leadership
 
 ---
 
 <div align="center">
-  <img width="" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eissaDev&layout=compact&hide_title=1&card_width=300" alt="Top language used in my repos" />
+  <img width="" src="https://github-readme-stats.vercel.app/api/top-langs/?username=essaDev&layout=compact&hide_title=1&card_width=300" alt="Top language used in my repos" />
   <br />
   <small>Languages most used in my public repositories</small>
 </div>
@@ -59,27 +59,27 @@ Some of my real projects:
 
 ## 🧠 My Interests
 
-- Artificial Intelligence 🤖
-- Machine Learning & Data Science
-- Competitive Programming & Debugging 🧠
+- Artificial Intelligence & Smart Robotics 🤖
+- Machine Learning & Data Science 📊
+- Competitive Programming & Debugging 🧩
 - Bodybuilding 💪
 - Fishing 🎣
-- Reading 📚
-- Self-development 💼
+- Reading & Tech Books 📚
+- Self-development & Entrepreneurship 💼
 
 ---
 
 ## ✍️ Recent Projects & Activities
 
-* 🔨 Built a full Real Estate Management System with OOP & SQL
-* 📊 Data analysis project using Python and Power BI
-* 🤖 Prototype ML model for price prediction
+* 🛠 Built a full real estate management system with OOP & SQL
+* 📊 Explored and visualized data using Python & Power BI
+* 🤖 Created a basic ML model for predicting housing prices
 
 ---
 
 ## 📩 Subscribe to my dev newsletter
 
-<a href="https://mailchi.mp/example/eissa-ai-newsletter">
+<a href="https://mailchi.mp/example/essa-ai-newsletter">
   <table align="right">
       <tr>
           <td>
@@ -92,4 +92,3 @@ Some of my real projects:
 ---
 
 > “Success isn’t a dream, it’s a plan with consistency.” – Essa
-
