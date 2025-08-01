@@ -1,7 +1,7 @@
-# Hi, I'm Eissa Ali 💻✨
+# Hi, I'm Essa Ali 💻✨
 
 <div align="right">
-  <a href="https://www.buymeacoffee.com/eissaAI">
+  <a href="https://www.buymeacoffee.com/essaAI">
     <img src="https://img.shields.io/badge/☕️-Support Me-orange.svg?style=flat" alt="Support me" />
   </a>
 </div>
@@ -91,5 +91,5 @@ Some of my real projects:
 
 ---
 
-> “Success isn’t a dream, it’s a plan with consistency.” – Eissa
+> “Success isn’t a dream, it’s a plan with consistency.” – Essa
 
