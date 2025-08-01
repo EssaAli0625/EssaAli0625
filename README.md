@@ -1,8 +1,8 @@
-# مرحبًا، أنا عيسى علي 💻🌟
+# Hi, I'm Eissa Ali 💻✨
 
 <div align="right">
-  <a href="https://www.buymeacoffee.com/essaAI">
-    <img src="https://img.shields.io/badge/☕️-ادعمني-orange.svg?style=flat" alt="ادعمني" />
+  <a href="https://www.buymeacoffee.com/eissaAI">
+    <img src="https://img.shields.io/badge/☕️-Support Me-orange.svg?style=flat" alt="Support me" />
   </a>
 </div>
 
@@ -19,70 +19,71 @@
     <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="linkedin" height="22px" width="22px" />
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:issa.dev@example.com">
+  <a href="mailto:eissa.dev@example.com">
     <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/protonmail.svg" alt="email" height="22px" width="22px" />
   </a>
 </p>
 
-أنا طالب في كلية الحاسبات والذكاء الاصطناعي في جامعة MNU 👨‍🎓، حاليًا في الفرقة التانية، ومهتم جدًا بالبرمجة وتحليل البيانات 🤖📊.
+I'm a second-year student at the Faculty of Computers and Artificial Intelligence – MNU 👨‍🎓. I'm passionate about software development, data analysis, and building real-world projects with code that matters 🚀.
 
-بتعامل مع لغات زي:
+I work with:
 - C++ 💪
 - C# 🎯
 - Java ☕
 - Python 🐍
 
-وكمان بشتغل على مشاريع حقيقية زي:
-- 🏗 **DreamCrafter** (بايثون)
-- 🏢 **نظام إدارة العقارات**
+Some of my real projects:
+- 🧠 **DreamCrafter** – Python-based creative AI project
+- 🏢 **Real Estate Management System** – Full-stack desktop app
 
 ---
 
-## 💡 المهارات والتقنيات
+## 💡 Skills & Technologies
 
-- هياكل البيانات والخوارزميات
-- برمجة كائنية التوجه (OOP)
+- Data Structures & Algorithms
+- Object-Oriented Programming (OOP)
 - SQL / MySQL
-- تحليل البيانات باستخدام Pandas, NumPy, Seaborn, scikit-learn
+- Data Analysis with Pandas, NumPy, Seaborn, scikit-learn
 - Power BI 📊
+- Problem-solving & teamwork
 
 ---
 
 <div align="center">
-  <img width="" src="https://github-readme-stats.vercel.app/api/top-langs/?username=essaDev&layout=compact&hide_title=1&card_width=300" alt="Top language used in my repos" />
+  <img width="" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eissaDev&layout=compact&hide_title=1&card_width=300" alt="Top language used in my repos" />
   <br />
-  <small>اللغات اللي بستخدمها أكتر في الريبو بتاعي</small>
+  <small>Languages most used in my public repositories</small>
 </div>
 
 ---
 
-## 🧠 اهتماماتي
+## 🧠 My Interests
 
-- الذكاء الاصطناعي 🤖
-- تعلم الآلة
-- البرمجة وحل المشكلات 💻
-- كمال الأجسام 💪
-- الصيد 🎣
-- القراءة 📚
-- تطوير الذات 💼
-
----
-
-## ✍️ آخر المشاريع/المقالات
-
-* 🔨 بناء نظام إدارة عقارات كامل باستخدام OOP وSQL
-* 📊 تحليل بيانات باستخدام Python وPower BI
-* 🤖 نموذج أولي لتوقع الأسعار باستخدام تعلم الآلة
+- Artificial Intelligence 🤖
+- Machine Learning & Data Science
+- Competitive Programming & Debugging 🧠
+- Bodybuilding 💪
+- Fishing 🎣
+- Reading 📚
+- Self-development 💼
 
 ---
 
-## 📩 اشترك في النشرة لو مهتم باللي بعمله
+## ✍️ Recent Projects & Activities
 
-<a href="https://mailchi.mp/example/essa-ai-newsletter">
+* 🔨 Built a full Real Estate Management System with OOP & SQL
+* 📊 Data analysis project using Python and Power BI
+* 🤖 Prototype ML model for price prediction
+
+---
+
+## 📩 Subscribe to my dev newsletter
+
+<a href="https://mailchi.mp/example/eissa-ai-newsletter">
   <table align="right">
       <tr>
           <td>
-            👉 &nbsp;&nbsp;اشترك في النشرة البريدية
+            👉 &nbsp;&nbsp;Join the newsletter
           </td>
       </tr>
   </table>
@@ -90,5 +91,5 @@
 
 ---
 
-> "النجاح مش بس حلم.. النجاح خطة واستمرارية" – عيسى
+> “Success isn’t a dream, it’s a plan with consistency.” – Eissa
 
